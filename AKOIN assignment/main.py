@@ -4,7 +4,7 @@ import requests
 
 # ---------------- CONFIG ----------------
 
-API_KEY = "AIzaSyDQ2LXzgf2jXHGamsMR0wooBgrjRVgyN1I"
+API_KEY = "your api key"
 
 URL = (
     "https://generativelanguage.googleapis.com/v1beta/"
@@ -170,4 +170,5 @@ if clicked:
 
             except Exception as e:
                 st.error("Failed to generate JSON")
+
                 st.code(str(e))
